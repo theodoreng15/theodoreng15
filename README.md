@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Radish<br>📫 How to reach me: theodoreng2@gmail.com<br><br>
+🔭 I’m currently working on Radish & Advent of Code 2026 <br> 📫 How to reach me: theodoreng2@gmail.com<br><br>
 
 
 ## 🌐 Socials:
